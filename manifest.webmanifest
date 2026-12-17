@@ -1,0 +1,10 @@
+{
+  "name": "Second Life 2.0",
+  "short_name": "Second Life",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Private-first daily assistant and creator planner.",
+  "icons": []
+}
